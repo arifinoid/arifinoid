@@ -20,55 +20,54 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 1 hr 32 mins        ██████░░░░░░░░░░░░░░░░░░░   24.53 % 
-Python                   1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
-Bash                     54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-Nix                      45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-TypeScript               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+Python                   3 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.44 % 
+Markdown                 2 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   31.23 % 
+Nix                      44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Bash                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+Other                    12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 58 mins       ████████████████████████░   94.75 % 
-Neovim                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+Claude Code              8 hrs 6 mins        █████████████████████████   98.23 % 
+Neovim                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 💻 Operating System: 
-WSL                      5 hrs 49 mins       ███████████████████████░░   92.46 % 
-Linux                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+WSL                      8 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 10 mins (97.93%)
+⏱ AI Coding Time: 8 hrs 10 mins (99.03%)
 
-✍️ 7,759 lines written by AI, 85 lines written by hand (98.92% AI-written)
+✍️ 6,138 lines written by AI, 62 lines written by hand (99.0% AI-written)
 
-🔤 1,211,613 Input Tokens, 416,602 Output Tokens
+🔤 2,191,391 Input Tokens, 503,442 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 40 AI Prompts
+🧠 7 AI Sessions, 50 AI Prompts
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.92% of written lines came from AI
-📄 Detailed Prompter — average 1,386 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 1.03% of changed lines were hand-edited
+🤖 AI-Driven — 99.0% of written lines came from AI
+📚 Verbose Prompter — average 1,631 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.94% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-TypeScript               52 repos            ███████░░░░░░░░░░░░░░░░░░   29.71 % 
-Go                       6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
-Python                   6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
-Rust                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
-Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+TypeScript               56 repos            ███████░░░░░░░░░░░░░░░░░░   26.67 % 
+Python                   10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+Go                       8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+Rust                     8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+Shell                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 ```
 
 
 
 
- Last Updated on 12/12/2026 16:20:10 UTC
+ Last Updated on 13/12/2026 15:20:25 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
