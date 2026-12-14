@@ -12,7 +12,7 @@
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-138%20hrs%2028%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -20,54 +20,57 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Python                   3 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.44 % 
-Markdown                 2 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   31.23 % 
-Nix                      44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
-Bash                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
-Other                    12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Python                   4 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   33.79 % 
+Markdown                 4 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.25 % 
+Text                     1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Nix                      52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Bash                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 6 mins        █████████████████████████   98.23 % 
-Neovim                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+Claude Code              12 hrs 39 mins      ███████████████████████░░   90.38 % 
+Neovim                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+OpenCode                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
 
 💻 Operating System: 
-WSL                      8 hrs 15 mins       █████████████████████████   100.00 % 
+WSL                      14 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 10 mins (99.03%)
+⏱ AI Coding Time: 13 hrs 35 mins (97.12%)
 
-✍️ 6,138 lines written by AI, 62 lines written by hand (99.0% AI-written)
+✍️ 14,675 lines written by AI, 63 lines written by hand (99.57% AI-written)
 
-🔤 2,191,391 Input Tokens, 503,442 Output Tokens
+🔤 4,791,277 Input Tokens, 1,239,062 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $8.05 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 50 AI Prompts
+🧠 12 AI Sessions, 83 AI Prompts
+
+DeepSeek                 76 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.0% of written lines came from AI
-📚 Verbose Prompter — average 1,631 characters per prompt
+🤖 AI-Driven — 99.57% of written lines came from AI
+📚 Verbose Prompter — average 1,813 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.94% of changed lines were hand-edited
+🚀 High AI Trust — 0.66% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-TypeScript               56 repos            ███████░░░░░░░░░░░░░░░░░░   26.67 % 
-Python                   10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
-Go                       8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-Rust                     8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+TypeScript               57 repos            ███████░░░░░░░░░░░░░░░░░░   27.01 % 
+Python                   10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Go                       8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Rust                     8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 Shell                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 ```
 
 
 
 
- Last Updated on 13/12/2026 15:20:25 UTC
+ Last Updated on 14/12/2026 16:42:12 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
