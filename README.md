@@ -60,9 +60,9 @@ DeepSeek                 76 lines            ███████████�
 **I Mostly Code in JavaScript** 
 
 ```text
-TypeScript               57 repos            ███████░░░░░░░░░░░░░░░░░░   27.01 % 
+TypeScript               56 repos            ███████░░░░░░░░░░░░░░░░░░   26.54 % 
 Python                   10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
-Go                       8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Go                       9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
 Rust                     8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 Shell                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 ```
@@ -70,7 +70,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 21:03:01 UTC
+ Last Updated on 16/12/2026 13:03:05 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
