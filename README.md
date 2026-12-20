@@ -20,42 +20,42 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Go                       5 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   31.37 % 
-Markdown                 4 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   24.28 % 
-TypeScript               2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Python                   1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-Text                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+Go                       5 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
+Markdown                 4 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   24.86 % 
+TypeScript               2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+Text                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+Python                   48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 21 mins      ███████████████████████░░   91.99 % 
-Neovim                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
-OpenCode                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+Claude Code              16 hrs 4 mins       ███████████████████████░░   91.37 % 
+Neovim                   1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+OpenCode                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
 Vim                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-WSL                      18 hrs 52 mins      █████████████████████████   100.00 % 
+WSL                      17 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 30 mins (98.08%)
+⏱ AI Coding Time: 17 hrs 13 mins (97.94%)
 
-✍️ 29,472 lines written by AI, 11 lines written by hand (99.96% AI-written)
+✍️ 27,981 lines written by AI, 11 lines written by hand (99.96% AI-written)
 
-🔤 9,112,348 Input Tokens, 2,485,210 Output Tokens
+🔤 8,034,955 Input Tokens, 2,412,289 Output Tokens
 
 💵 $8.45 Estimated AI Cost This Week
 
-🧠 47 AI Sessions, 137 AI Prompts
+🧠 46 AI Sessions, 132 AI Prompts
 
 DeepSeek                 76 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.96% of written lines came from AI
-📚 Verbose Prompter — average 3,232 characters per prompt
+📚 Verbose Prompter — average 3,169 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.16% of changed lines were hand-edited
+🚀 High AI Trust — 0.17% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -71,7 +71,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 07:18:07 UTC
+ Last Updated on 20/12/2026 07:28:20 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
